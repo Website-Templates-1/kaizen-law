@@ -4,9 +4,7 @@ slug: impaired-driving-dui-ontario
 metaDescription: >-
   Charged with impaired driving (DUI) in Ontario? Learn about impaired driving
   charges, penalties, and how a criminal defence lawyer can help you?
-excerpt: >-
-  Charged with impaired driving (DUI) in Ontario? Learn about potential
-  penalties, your legal rights and how a criminal defence lawyer can help.
+excerpt: impaired-driving-dui
 publishedAt: '2026-12-24'
 updatedAt: '2026-12-24'
 author: Kaizen Law Professional Corporation
