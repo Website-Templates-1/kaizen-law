@@ -8,7 +8,7 @@ excerpt: impaired-driving-dui
 publishedAt: '2026-12-24'
 updatedAt: '2026-12-24'
 author: Kaizen Law Professional Corporation
-status: draft
+status: published
 ---
 
 Being charged with impaired driving, commonly referred to as driving under the influence (DUI), can be a stressful and overwhelming experience. An impaired driving matter may have significant consequences for your driving privileges, employment and personal circumstances.
